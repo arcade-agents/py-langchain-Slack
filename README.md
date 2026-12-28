@@ -188,6 +188,30 @@ The following tools require human confirmation before execution:
 - `Slack_ListConversations`
 - `Slack_ListUsers`
 - `Slack_SendMessage`
+- `Slack_CancelScheduledMessage`
+- `Slack_CreateCanvas`
+- `Slack_CreateConversation`
+- `Slack_CreateFileUpload`
+- `Slack_CreateList`
+- `Slack_CreateListRecord`
+- `Slack_CreateScheduledMessage`
+- `Slack_DeleteCanvas`
+- `Slack_DeleteFiles`
+- `Slack_DeleteListRecords`
+- `Slack_DeleteMessage`
+- `Slack_FinalizeFileUpload`
+- `Slack_ForwardMessage`
+- `Slack_InviteUsersToChannel`
+- `Slack_InviteUsersToConversation`
+- `Slack_MarkReadMessages`
+- `Slack_ReactToMessage`
+- `Slack_ReplaceListSchema`
+- `Slack_ShareCanvas`
+- `Slack_UpdateCanvas`
+- `Slack_UpdateList`
+- `Slack_UpdateListRecord`
+- `Slack_UpdateMessage`
+- `Slack_UploadFile`
 
 
 ## Getting Started
